@@ -1,0 +1,16 @@
+# Claude credentials — never commit
+credentials.json
+mcp-needs-auth-cache.json
+
+# Claude runtime directories
+cache/
+debug/
+backups/
+downloads/
+
+# Session data
+history.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
